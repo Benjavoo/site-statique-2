@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: #152237;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    padding-left: 98px;
+}
+
+#logo {
+    width: 100%;
+    height: 31px;
+}
+
+#formations {
+    color: white;
+    font-size: 15px;
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+}
+
+#search {
+    width: 477px;
+    height: 40px;
+    background-color: #152237;
+    border-radius: 6px;
+    border: 1px solid white;
+}
+
+::placeholder {
+    color: white;
+    padding-left: 17px;
+    font-family: Montserrat, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.auth-buttons {
+    display: flex;
+    gap: 19px;
+    padding-right: 101px;
+    button {
+        width: 130px;
+        height: 40px;
+        border-radius: 6px;
+        border: none;
+        cursor: pointer;
+    }
+}
+
+#signup {
+    background: linear-gradient(#44DD8A, #15B7E2);
+}
+
+.hero {
+    min-height: 451px;
+    background-image: linear-gradient(#44dd89b2, #15b6e2b2), url(Photos/bg-header.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+#hero-title {
+    width: 100%;
+    color: #152237;
+    font-size: 48px;
+    font-family: Montserrat, sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+#hero-subtitle {
+    width: 100%;
+    color: #000000;
+    font-size: 20px;
+    font-family: Montserrat, sans-serif;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+#hero-button {
+    width: 130px;
+    height: 40px;
+    border-radius: 6px;
+    border: none;
+    color: #152237;
+    background-color: white;
+    font-family: Montserrat, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.features {
+    padding-top: 30px;
+    padding-bottom: 51px;
+    padding-left: 100px;
+    padding-right: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.features h2 {
+    font-family: Montserrat, sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+.feature-cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.feature-card h3 {
+    font-family: Montserrat, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.feature-card p {
+    font-family: Montserrat, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    max-width: 280px;
+}
+
+#see-more {
+    width: 225px;
+    height: 40px;
+    border-radius: 6px;
+    border: none;
+    background-color: #152237;
+    color: white;
+    font-family: Montserrat, sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 43px;
+    align-self: center;
+}
+
+.feature-info {
+    padding-left: 14px;
+    padding-top: 21px;
+}
+
+.rating {
+    color: #FFC700;
+}
