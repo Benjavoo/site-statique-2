@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Montserrat, sans-serif;
 }
 
 .navbar {
@@ -25,12 +26,17 @@
     font-weight: 500;
 }
 
-#search {
+.search-container input {
     width: 477px;
     height: 40px;
     background-color: #152237;
     border-radius: 6px;
     border: 1px solid white;
+}
+
+.search-container i {
+    color: white;
+    transform: translateX(-180%);
 }
 
 ::placeholder {
@@ -46,6 +52,9 @@
     gap: 19px;
     padding-right: 101px;
     button {
+        font-family: Montserrat, sans-serif;
+        font-size: 15px;
+        font-weight: 500;
         width: 130px;
         height: 40px;
         border-radius: 6px;
@@ -60,7 +69,7 @@
 
 .hero {
     min-height: 451px;
-    background-image: linear-gradient(#44dd89b2, #15b6e2b2), url(Photos/bg-header.png);
+    background-image: linear-gradient(to right, #44dd89b2, #15b6e2b2), url(Photos/bg-header.png);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -114,6 +123,48 @@
     justify-content: space-between;
 }
 
+.feature-2 {
+    background-color: #152237;
+}
+
+.feature-card {
+    position: relative !important;
+    display: flex;
+    flex-direction: column;
+}
+
+.price {
+    font-family: Montserrat, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    background-color: #152237;
+    color: white;
+    width: 120px;
+    height: 31px;
+    padding: 8px 12px;
+    border-radius: 93px;
+    position: absolute;
+    right: 1rem;
+    transform: translateY(-70%);
+}
+
+.price del {
+    font-family: Montserrat, sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+}
+
+.price-2 {
+    background-color: white;
+    color: #152237;
+}
+
+.price-2 del {
+    color: #152237;
+}
+
 .features h2 {
     font-family: Montserrat, sans-serif;
     font-size: 36px;
@@ -130,16 +181,24 @@
     font-family: Montserrat, sans-serif;
     font-size: 24px;
     font-weight: 700;
+    padding-bottom: 11px;
+}
+
+.feature-2 .feature-card p,
+.feature-2 .feature-card h3,
+.feature-2 h2 {
+    color: white;
 }
 
 .feature-card p {
     font-family: Montserrat, sans-serif;
     font-size: 16px;
     font-weight: 400;
-    max-width: 280px;
+    max-width: 293px;
+    padding-bottom: 5px;
 }
 
-#see-more {
+.see-more {
     width: 225px;
     height: 40px;
     border-radius: 6px;
@@ -154,11 +213,711 @@
     align-self: center;
 }
 
+.see-more-2 {
+    background-color: white;
+    color: #152237;
+}
+
 .feature-info {
-    padding-left: 14px;
-    padding-top: 21px;
+    padding-top: 25px !important; /* Crée l'espace nécessaire pour éviter tout chevauchement */
+    padding-left: 0 !important;
 }
 
 .rating {
     color: #FFC700;
+    padding-bottom: 10px;
+}
+
+.avis-container {    
+    display: flex;
+    justify-content: space-between;
+    padding-left: 7.97%;
+    padding-right: 7.97%;
+    gap: 33px;
+}
+
+#avis-clients {
+    padding: 40px 30px 80px;
+}
+
+.avis-client {
+    margin-bottom: 40px;
+}
+
+.avis-client img {
+    border-radius: 50%;
+    width: 139px;
+    height: 139px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.avis-client h3 {
+    font-family: Montserrat, sans-serif;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #152237;
+}
+#avis-clients h2 {
+    text-align: center;
+    font-family: Montserrat, sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 66px;
+    color: #152237;
+}
+
+.avis-client p {
+    font-family: Montserrat, sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    color: #000000CC;
+    line-height: 30px;
+    letter-spacing: -1.5%;
+}
+
+.avantages {
+    padding: 79px 98px;
+    background-color: #F5F5F5;
+}
+
+.title-avantages {
+    font-family: Montserrat, sans-serif;
+    font-size: 40px;    
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 43px;
+    color: #152237;
+}
+
+.icones {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;  
+}
+
+.icone {
+    display: flex;
+    gap: 35px;
+}
+
+.icone-size {
+    font-size: 30px;
+    color: #44DD8A;
+}
+.icone-size-2 {
+    font-size: 30px;
+    color: white;
+}
+
+.all-items {
+    display: flex;
+    gap: 70px;
+}
+
+.text-0 {
+    font-family: Montserrat, sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    margin: 0;
+}
+
+.create {
+    padding: 79px 98px;
+    background-color: #44DD8A;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 740px;
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #F5F5F5;
+    padding-right: 61px;
+    padding-left: 103px;
+}
+
+.text-about {
+    font-family: Montserrat, sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    color: #152237;
+    line-height: 28px;
+    letter-spacing: -1.5%;
+}
+
+.about-img {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #152237;
+}
+
+.about-img img {
+    width: 430px;
+    height: 155px;
+}
+
+.contact {
+    padding: 79px 98px;
+}
+
+.contact-title {
+    font-family: Montserrat, sans-serif;
+    font-size: 40px;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: #152237;
+}
+
+.contact-content {
+    display: flex;
+    gap: 55.75px;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+#border {
+    width: 350px;
+    height: 1px;
+    background-color: #44DD8A;
+}
+
+#contact-inputs input {
+    border: none;
+    width: 600px;
+    height: 45px;
+    background-color: #152237;
+    padding: 10px;
+    font-family: Montserrat, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+#contact-inputs {
+    display: flex;
+    gap: 135px;  
+}
+
+::placeholder {
+    color: #FFFFFF;
+}
+
+#contact-textarea textarea {
+    width: 1336px;
+    height: 195px;
+    background-color: #152237;
+    margin-bottom: 20   px;
+    padding: 10px;
+    font-family: Montserrat, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.contact-content button {
+    width: 351.56px;
+    height: 45.3px;
+    padding: 10px 20px;
+    font-family: Montserrat, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #152237;
+    background-color: #44DD8A;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+footer {
+    border-top: 18px solid;
+    border-image: linear-gradient(to right, #44DD8A, #18A0FB) 1;
+    background-color: #152237;
+    color: #FFFFFF;
+    padding: 115px 7%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+#footer-content {
+    display: flex;
+    justify-content: space-between;
+}
+
+footer img {
+    width: 243px;
+    height: 87px;
+}
+
+#legal {
+    font-family: Montserrat, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+#legal ul {
+    list-style: none;
+    line-height: 24px;
+}
+
+#contact-info {
+    font-family: Montserrat, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+#contact-info ul {
+    list-style: none;
+    line-height: 24px;
+}
+
+#legal h3 {
+    margin-bottom: 16px;
+}
+
+#contact-info h3 {
+    margin-bottom: 16px;
+}
+
+.icone {
+    align-items: center;
+    gap: 19px;
+}
+
+.footer-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#footer-widgets {
+    display: flex;
+    justify-content: space-between;
+}
+
+#border-2 {
+    width: 100%;
+    height: 2px;
+    background-color: #44DD8A;
+}
+
+#footer-widgets i {
+    font-size: 30px;
+}
+
+
+
+
+
+
+
+/* ==========================================================================
+   BLOC MEDIA QUERY : RESPONSIVE SMARTPHONE UNIQUE
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+    
+    /* --- NAVBAR (LOGO & MENU BURGER UNIQUE) --- */
+    .navbar {
+        height: 70px;
+        padding: 0 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background-color: #152237;
+    }
+
+    #logo {
+        height: 32px;
+        width: auto;
+    }
+
+    /* Masquage des éléments desktops inutiles en mobile */
+    #formations, 
+    .search-container, 
+    .auth-buttons {
+        display: none !important;
+    }
+
+    /* Génération du menu burger graphique en CSS */
+    .navbar::after {
+        content: "\f0c9";
+        font-family: "Font Awesome 7 Free", "Font Awesome 5 Free", sans-serif;
+        font-weight: 900;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+    }
+
+    /* --- SECTION HERO --- */
+    .hero {
+        padding: 56px 24px;
+        min-height: auto;
+    }
+
+    #hero-title {
+        font-size: 32px;
+        text-transform: uppercase;
+        line-height: 1.2;
+        margin-bottom: 27px;
+    }
+
+    #hero-subtitle {
+        font-size: 20px;
+        text-transform: uppercase;
+        line-height: 22px;
+        color: #152237;
+        margin-bottom: 32px;
+    }
+
+    #hero-button {
+        width: 140px;
+        height: 44px;
+    }
+
+    /* --- FORMATIONS POPULAIRES & RÉCENTES --- */
+    .features {
+        padding: 56px 24px;
+    }
+
+    .features h2 {
+        font-size: 30px;
+        text-align: center;
+        margin-bottom: 32px;
+        text-transform: none;
+    }
+
+    .feature-cards {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .feature-card {
+        width: 100%;
+    }
+
+    .feature-card img {
+        width: 100%;
+        border-radius: 4px;
+    }
+
+    /* Badge Prix à cheval en bas à droite de l'image verte */
+    .price {
+        position: absolute !important;
+        /* Aligne le badge sur la droite de la carte */
+        right: 16px !important; 
+        
+        /* Supprime les anciens alignements */
+        top: 10px !important; 
+        bottom: auto !important;
+        
+        /* Repousse le badge exactement au niveau de la bordure basse de l'image */
+        /* (Le transform prend en compte la hauteur de l'image de votre maquette) */
+        transform: translateY(calc(100vw * 0.5625 - 15px)) !important; 
+        
+        /* Style identique à votre maquette mobile */
+        font-size: 20px !important;
+        font-weight: 700 !important;
+        padding: 6px 14px !important;
+        border-radius: 50px !important;
+        width: auto !important;
+        height: auto !important;
+        display: inline-flex !important;
+        align-items: center !important;
+        z-index: 10 !important;
+    }
+
+    .price del {
+        font-size: 10px !important;
+    }
+
+    .feature-info {
+        padding-left: 0;
+        padding-top: 12px;
+    }
+
+    .feature-info h3 {
+        font-size: 24px;
+        padding-bottom: 2px;
+    }
+
+    .feature-card p {
+        font-size: 15px;
+        max-width: 100%;
+    }
+
+    .see-more {
+        margin-top: 32px;
+        width: 100%;
+        max-width: 320px;
+    }
+
+    /* --- SECTION AVIS CLIENTS --- */
+    #avis-clients {
+        padding: 56px 24px;
+    }
+
+    #avis-clients h2 {
+        font-size: 26px;
+        margin-bottom: 40px;
+    }
+
+    .avis-container {
+        flex-direction: column;
+        gap: 48px;
+        padding: 0;
+    }
+
+    .avis-client {
+        display: flex;
+        flex-direction: column;
+        align-items: center;    
+    }
+
+    .avis-client img {
+        width: 110px;
+        height: 110px;
+        margin-bottom: 8px;
+    }
+
+    .avis-client h3 {
+        font-size: 24px;
+        margin-bottom: 6px;
+    }
+
+    .rating {   
+        font-size: 16px;
+        padding-bottom: 12px;
+    }
+
+    .avis-client p {
+        font-size: 16px;
+        line-height: 30px;
+    }
+
+    /* --- AVANTAGES & DEVENIR FORMATEUR (STRUCTURES) --- */
+    .avantages,
+    .create {
+        padding: 48px 24px;
+        display: flex;
+        flex-direction: column; /* Force toute la section à s'aligner de haut en bas */
+    }
+
+    .img-1,
+    .icones {
+        display:contents;
+    }
+
+    .title-avantages {
+        font-size: 30px;
+        text-align: center;
+        line-height: 1.3;
+        margin-bottom: 30px;
+    }
+
+    /* --- CORRECTION ULTRA-CIBLÉE DU TITRE CRÉATION --- */
+    .create h2 {
+        font-size: 0 !important; /* Masque le texte d'origine sur mobile */
+        margin-bottom: 0;
+        order: -1; /* Le titre reste en premier */
+    }
+
+    .create h2::after {
+        content: "Créez vos\A formations"; /* Réécrit le titre exact de la maquette */
+        font-size: 30px; /* Redonne la bonne taille au texte */
+        font-weight: 900;
+        display: block;
+        text-align: center;
+        line-height: 1.3;
+        color: #152237;
+    }
+
+
+    .icones {
+        gap: 20px;
+        width: 100%;
+    }
+
+    .icone {
+        gap: 16px;
+        align-items: flex-start;
+    }
+
+    .icone-size,
+    .icone-size-2 {
+        font-size: 22px;
+        min-width: 24px;
+    }
+
+    .text-0 {
+        font-size: 15px;
+        line-height: 22px;
+    }
+
+    /* Gestion de l'ordre d'affichage des listes et des images d'illustration */
+    .avantages .all-items {
+        display: flex;
+        flex-direction: column; /* Liste en haut, image en bas */
+        gap: 24px;
+    }
+
+    .avantages img {
+        width: 100%;
+        height: auto;
+        margin-top: 8px;
+        border-radius: 4px;
+    }
+
+    .create .all-items {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .create img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 8px;
+        border-radius: 4px;
+    }
+
+    /* --- SECTION A PROPOS --- */
+    .about {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+    }
+
+    .about-content {
+        padding: 48px 24px;
+    }
+
+    .about-content h2 {
+        font-size: 30px;
+        text-align: center;
+        line-height: 1.3;
+        margin-bottom: 24px;
+    }
+
+    .text-about {
+        font-size: 18px;
+        line-height: 22px;
+    }
+
+    .about-img {
+        padding: 56px 24px;
+        background-color: #152237;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 393px;
+    }
+
+    .about-img img {
+        width: 180px;
+        height: auto;
+    }
+
+    /* --- SECTION ME CONTACTER --- */
+    .contact {
+        padding: 48px 24px;
+    }
+
+    .contact-title {
+        font-size: 30px;
+        text-align: center;
+        margin-bottom: 32px;
+    }
+
+    .contact-content {
+        width: 100%;
+        gap: 16px;
+    }
+
+    #border {
+        display: none;
+    }
+
+    #contact-inputs {
+        flex-direction: column;
+        width: 100%;
+        gap: 16px;
+    }
+
+    #contact-inputs input {
+        width: 100%;
+        height: 48px;
+        border-radius: 4px;
+    }
+
+    #contact-textarea {
+        width: 100%;
+    }
+
+    #contact-textarea textarea {
+        width: 100%;
+        height: 160px;
+        border-radius: 4px;
+        margin-bottom: 8px;
+    }
+
+    .contact-content button {
+        width: 100%;
+        height: 48px;
+        border-radius: 4px;
+    }
+
+    /* --- FOOTER MOBILE --- */
+    footer {
+        padding: 56px 24px;
+        align-items: center;
+        text-align: center;
+        gap: 40px;
+    }
+
+    #footer-content {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        width: 100%;
+    }
+
+    footer img {
+        width: 180px;
+        height: auto;
+        margin-bottom: 10px;
+    }
+
+    #legal h3,
+    #contact-info h3 {
+        font-size: 15px;
+        margin-bottom: 16px;
+    }
+
+    #legal ul {
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #legal ul li,
+    #contact-info p {
+        font-size: 15px;
+    }
+
+    #border-2,
+    #footer-widgets {
+        display: none;
+    }
+
 }
