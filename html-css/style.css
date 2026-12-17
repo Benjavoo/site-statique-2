@@ -556,6 +556,13 @@ footer img {
         color: white;
         font-size: 20px;
         cursor: pointer;
+        display: inline-block; 
+        transition: transform 0.3s ease, color 0.3s ease;
+    }
+
+    .navbar.active::after {
+    content: "\f00d"; /* Icône croix (fa-xmark) */
+    transform: rotate(90deg); /* Animation de rotation */
     }
 
     /* --- SECTION HERO --- */
